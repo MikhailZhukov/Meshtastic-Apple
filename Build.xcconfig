@@ -1,0 +1,15 @@
+// Project-wide build settings.
+//
+// Defaults match upstream Meshtastic configuration.
+// To override DEVELOPMENT_TEAM / BUNDLE_ID_PREFIX for a personal fork,
+// create Local.xcconfig next to this file (it is gitignored).
+//
+// Example Local.xcconfig:
+//   DEVELOPMENT_TEAM = ABCDEFGHIJ
+//   BUNDLE_ID_PREFIX = com.example
+
+BUNDLE_ID_PREFIX = gvh
+DEVELOPMENT_TEAM = GCH7VS5Y9R
+MESHTASTIC_ENTITLEMENTS = Meshtastic/Meshtastic.entitlements
+
+#include? "Local.xcconfig"

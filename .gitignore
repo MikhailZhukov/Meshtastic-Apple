@@ -6,6 +6,10 @@
 xcuserdata/
 SupportingFiles/
 
+## Local developer build overrides (DEVELOPMENT_TEAM, BUNDLE_ID_PREFIX, ...)
+Local.xcconfig
+*.local.entitlements
+
 ## compatibility with Xcode 8 and earlier (ignoring not required starting Xcode 9)
 *.xcscmblueprint
 *.xccheckout
